@@ -1,0 +1,48 @@
+name: Code Quality
+
+on:
+  push:
+    branches: [Main, develop]
+  pull_request:
+    branches: [Main, develop]
+
+jobs:
+  lint-and-static-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Verify no advertising, tracking or analytics SDKs
+        run: |
+          if grep -rniE "com\\.google\\.android\\.gms:.*ads|com\\.facebook\\.android|com\\.appsflyer|com\\.adjust|firebase-analytics|sentry|amplitude|mixpanel|segment" app/build.gradle.kts gradle/libs.versions.toml app/src/main/AndroidManifest.xml; then
+            echo "Forbidden advertising/tracking dependency found"
+            exit 1
+          fi
+          echo "No advertising, tracking or analytics SDK detected."
+
+      - name: Verify no INTERNET permission in manifest
+        run: |
+          if grep -n "android.permission.INTERNET" app/src/main/AndroidManifest.xml; then
+            echo "INTERNET permission is not allowed in version 1.0 (offline-first, no uploads)."
+            exit 1
+          fi
+          echo "No INTERNET permission declared."
+
+      - name: Android Lint
+        run: |
+          if [ -x ./gradlew ]; then GRADLE=./gradlew; else GRADLE=gradle; fi
+          $GRADLE :app:lintDebug --console=plain
+
+      - name: Upload lint report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: code-quality-lint-report
+          path: app/build/reports/lint-results-debug.html

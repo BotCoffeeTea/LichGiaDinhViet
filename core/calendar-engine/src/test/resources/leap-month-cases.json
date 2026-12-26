@@ -1,0 +1,29 @@
+{
+  "description": "Vietnamese lunar leap months (tháng nhuận), their start date and end date.",
+  "sources": [
+    {"name": "lichamviet.com - Tháng nhuận âm lịch các năm", "url": "https://lichamviet.com/thang-nhuan-am-lich", "collected": "2026-12-26"},
+    {"name": "phamhungtien.com - Năm nhuận và tháng nhuận âm lịch", "url": "https://phamhungtien.com/huong-dan/nam-nhuan-la-gi", "collected": "2026-12-26"}
+  ],
+  "note": "Cross-checked 2020, 2023, 2025, 2028, 2031, 2033 against the second source; both agree. End dates equal start date + 29 days for 29-day leap months.",
+  "cases": [
+    {"year": 1985, "month": 2, "start": "1985-03-21", "end": "1985-04-19"},
+    {"year": 1987, "month": 7, "start": "1987-08-24", "end": "1987-09-22"},
+    {"year": 1990, "month": 5, "start": "1990-06-23", "end": "1990-07-21"},
+    {"year": 1993, "month": 3, "start": "1993-04-22", "end": "1993-05-20"},
+    {"year": 1995, "month": 8, "start": "1995-09-24", "end": "1995-10-23"},
+    {"year": 1998, "month": 5, "start": "1998-06-24", "end": "1998-07-22"},
+    {"year": 2001, "month": 4, "start": "2001-05-23", "end": "2001-06-20"},
+    {"year": 2004, "month": 2, "start": "2004-03-21", "end": "2004-04-18"},
+    {"year": 2006, "month": 7, "start": "2006-08-24", "end": "2006-09-21"},
+    {"year": 2009, "month": 5, "start": "2009-06-23", "end": "2009-07-21"},
+    {"year": 2012, "month": 4, "start": "2012-05-21", "end": "2012-06-18"},
+    {"year": 2014, "month": 9, "start": "2014-10-24", "end": "2014-11-21"},
+    {"year": 2017, "month": 6, "start": "2017-07-23", "end": "2017-08-21"},
+    {"year": 2020, "month": 4, "start": "2020-05-23", "end": "2020-06-20"},
+    {"year": 2023, "month": 2, "start": "2023-03-22", "end": "2023-04-19"},
+    {"year": 2025, "month": 6, "start": "2025-07-25", "end": "2025-08-22"},
+    {"year": 2028, "month": 5, "start": "2028-06-23", "end": "2028-07-21"},
+    {"year": 2031, "month": 3, "start": "2031-04-21", "end": "2031-05-20"},
+    {"year": 2033, "month": 11, "start": "2033-12-22", "end": "2034-01-19"}
+  ]
+}

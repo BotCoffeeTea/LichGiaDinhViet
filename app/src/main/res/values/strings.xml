@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lịch Gia Đình Việt</string>
+    <string name="widget_2x2_label">Lịch Việt 2×2</string>
+    <string name="widget_2x4_label">Lịch Việt 2×4</string>
+    <string name="widget_4x4_label">Lịch Việt 4×4</string>
+    <string name="widget_2x2_description">Ngày dương, ngày âm, thứ</string>
+    <string name="widget_2x4_description">Ngày tháng, giờ hoàng đạo, sự kiện</string>
+    <string name="widget_4x4_description">Lịch tháng, ngày âm, ngày lễ, sự kiện</string>
+</resources>

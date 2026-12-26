@@ -1,0 +1,12 @@
+{
+  "description": "Mùng 1 Tết Nguyên Đán for lunar years 1945 and 1950.",
+  "sources": [
+    {"name": "Tết Ất Dậu 1945 (13/02/1945, historical record)", "url": "https://vi.wikipedia.org/wiki/T%E1%BA%BFt", "collected": "2026-12-26"},
+    {"name": "cv.cm - Bảng ngày Tết Nguyên đán 1950-2036", "url": "https://cv.cm/vi/learn/knowledge/lunar-new-year-dates", "collected": "2026-12-26"}
+  ],
+  "coverageNote": "Partial only. Years 1900-1944 and 1946-1949 are not covered by an independent reference source in this dataset.",
+  "cases": [
+    {"lunarYear": 1945, "date": "1945-02-13"},
+    {"lunarYear": 1950, "date": "1950-02-17"}
+  ]
+}

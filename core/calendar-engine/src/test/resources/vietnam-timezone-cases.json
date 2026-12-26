@@ -1,0 +1,14 @@
+{
+  "description": "Cases where the Vietnamese lunar calendar (UTC+7) is known to differ from the Chinese calendar (UTC+8). The lunar New Year in Vietnam falls on the listed date.",
+  "sources": [
+    {"name": "cv.cm - Bảng ngày Tết Nguyên đán (Tết 1985: 21/1, Tết 2007: 17/2)", "url": "https://cv.cm/vi/learn/knowledge/lunar-new-year-dates", "collected": "2026-12-26"},
+    {"name": "tinhtuoi.com - Tết 2030 Canh Tuất: 2/2/2030", "url": "https://tinhtuoi.com/cong-cu-kiem-tra-nam-nhuan", "collected": "2026-12-26"},
+    {"name": "Vietnamese Tết Mậu Thân 1968 began on 29 January 1968", "url": "https://en.wikipedia.org/wiki/Tet_Offensive", "collected": "2026-12-26"}
+  ],
+  "cases": [
+    {"lunarYear": 1968, "date": "1968-01-29", "note": "Tết Mậu Thân; China celebrated on 30 January 1968"},
+    {"lunarYear": 1985, "date": "1985-01-21", "note": "China celebrated on 20 February 1985 (Vietnam has leap month 2 in 1985)"},
+    {"lunarYear": 2007, "date": "2007-02-17", "note": "China celebrated on 18 February 2007"},
+    {"lunarYear": 2030, "date": "2030-02-02", "note": "New moon is on 3 February 00:07 in UTC+8 but 2 February 23:07 in UTC+7"}
+  ]
+}

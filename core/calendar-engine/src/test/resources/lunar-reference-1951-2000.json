@@ -1,0 +1,33 @@
+{
+  "description": "Mùng 1 Tết Nguyên Đán (lunar 1/1) compared with Gregorian dates, lunar years 1976-2000.",
+  "sources": [
+    {"name": "cv.cm - Bảng ngày Tết Nguyên đán 1950-2036", "url": "https://cv.cm/vi/learn/knowledge/lunar-new-year-dates", "collected": "2026-12-26"}
+  ],
+  "cases": [
+    {"lunarYear": 1976, "date": "1976-01-31"},
+    {"lunarYear": 1977, "date": "1977-02-18"},
+    {"lunarYear": 1978, "date": "1978-02-07"},
+    {"lunarYear": 1979, "date": "1979-01-28"},
+    {"lunarYear": 1980, "date": "1980-02-16"},
+    {"lunarYear": 1981, "date": "1981-02-05"},
+    {"lunarYear": 1982, "date": "1982-01-25"},
+    {"lunarYear": 1983, "date": "1983-02-13"},
+    {"lunarYear": 1984, "date": "1984-02-02"},
+    {"lunarYear": 1985, "date": "1985-01-21"},
+    {"lunarYear": 1986, "date": "1986-02-09"},
+    {"lunarYear": 1987, "date": "1987-01-29"},
+    {"lunarYear": 1988, "date": "1988-02-17"},
+    {"lunarYear": 1989, "date": "1989-02-06"},
+    {"lunarYear": 1990, "date": "1990-01-27"},
+    {"lunarYear": 1991, "date": "1991-02-15"},
+    {"lunarYear": 1992, "date": "1992-02-04"},
+    {"lunarYear": 1993, "date": "1993-01-23"},
+    {"lunarYear": 1994, "date": "1994-02-10"},
+    {"lunarYear": 1995, "date": "1995-01-31"},
+    {"lunarYear": 1996, "date": "1996-02-19"},
+    {"lunarYear": 1997, "date": "1997-02-07"},
+    {"lunarYear": 1998, "date": "1998-01-28"},
+    {"lunarYear": 1999, "date": "1999-02-16"},
+    {"lunarYear": 2000, "date": "2000-02-05"}
+  ]
+}
