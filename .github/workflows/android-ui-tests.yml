@@ -33,9 +33,9 @@ jobs:
           target: google_apis
           arch: x86_64
           disable-animations: true
+          # The emulator action runs each line in a separate shell, so keep the command on one line.
           script: |
-            if [ -x ./gradlew ]; then GRADLE=./gradlew; else GRADLE=gradle; fi
-            $GRADLE :app:connectedDebugAndroidTest --console=plain
+            ./gradlew :app:connectedDebugAndroidTest --console=plain
       - name: Upload UI test reports
         if: always()
         uses: actions/upload-artifact@v4
