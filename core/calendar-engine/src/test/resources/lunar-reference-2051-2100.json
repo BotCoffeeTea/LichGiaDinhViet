@@ -1,0 +1,6 @@
+{
+  "description": "Independent reference cases for lunar years 2051-2100.",
+  "sources": [],
+  "coverageNote": "NOT YET POPULATED. No independent source has been collected for 2051-2100. The engine still converts these years (validated only by internal consistency tests), and accuracy beyond 2050 is not independently verified.",
+  "cases": []
+}

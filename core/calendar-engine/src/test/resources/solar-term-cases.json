@@ -1,0 +1,34 @@
+{
+  "description": "Start dates of the 24 solar terms in Vietnamese local time for 2024.",
+  "sources": [
+    {"name": "Hong Kong Observatory - 24 Solar Terms (reference names and longitudes)", "url": "https://www.hko.gov.hk/en/gts/time/24solarterms.htm", "collected": "2026-12-26"},
+    {"name": "Taiwan Ministry of Agriculture/Wuhan reference table (approximate dates)", "url": "https://www.moa.gov.tw/ws.php?id=2507770", "collected": "2026-12-26"}
+  ],
+  "note": "2024 term dates are standard published dates; HKO times are UTC+8, Vietnam is UTC+7. No 2024 term falls between 00:00 and 01:00 local time, so the dates are identical.",
+  "cases": [
+    {"year": 2024, "name": "Tiểu hàn", "date": "2024-01-06"},
+    {"year": 2024, "name": "Đại hàn", "date": "2024-01-20"},
+    {"year": 2024, "name": "Lập xuân", "date": "2024-02-04"},
+    {"year": 2024, "name": "Vũ thủy", "date": "2024-02-19"},
+    {"year": 2024, "name": "Kinh trập", "date": "2024-03-05"},
+    {"year": 2024, "name": "Xuân phân", "date": "2024-03-20"},
+    {"year": 2024, "name": "Thanh minh", "date": "2024-04-04"},
+    {"year": 2024, "name": "Cốc vũ", "date": "2024-04-19"},
+    {"year": 2024, "name": "Lập hạ", "date": "2024-05-05"},
+    {"year": 2024, "name": "Tiểu mãn", "date": "2024-05-20"},
+    {"year": 2024, "name": "Mang chủng", "date": "2024-06-05"},
+    {"year": 2024, "name": "Hạ chí", "date": "2024-06-21"},
+    {"year": 2024, "name": "Tiểu thử", "date": "2024-07-06"},
+    {"year": 2024, "name": "Đại thử", "date": "2024-07-22"},
+    {"year": 2024, "name": "Lập thu", "date": "2024-08-07"},
+    {"year": 2024, "name": "Xử thử", "date": "2024-08-22"},
+    {"year": 2024, "name": "Bạch lộ", "date": "2024-09-07"},
+    {"year": 2024, "name": "Thu phân", "date": "2024-09-22"},
+    {"year": 2024, "name": "Hàn lộ", "date": "2024-10-08"},
+    {"year": 2024, "name": "Sương giáng", "date": "2024-10-23"},
+    {"year": 2024, "name": "Lập đông", "date": "2024-11-07"},
+    {"year": 2024, "name": "Tiểu tuyết", "date": "2024-11-22"},
+    {"year": 2024, "name": "Đại tuyết", "date": "2024-12-06"},
+    {"year": 2024, "name": "Đông chí", "date": "2024-12-21"}
+  ]
+}
